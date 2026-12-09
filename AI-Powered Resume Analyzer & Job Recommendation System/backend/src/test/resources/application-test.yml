@@ -1,0 +1,25 @@
+spring:
+  datasource:
+    url: jdbc:h2:mem:careerfit_test;MODE=MySQL;DB_CLOSE_DELAY=-1
+    username: sa
+    password:
+    driver-class-name: org.h2.Driver
+
+  jpa:
+    hibernate:
+      ddl-auto: create-drop
+
+app:
+  jwt:
+    secret: TestJwtSecretKeyWithEnoughLengthForHS256Algorithm2026!
+    expiration-ms: 3600000
+  storage:
+    upload-dir: ./target/test-uploads
+  llm:
+    provider: openai
+    api-key: test-key
+    base-url: http://localhost:9999/v1
+    model: gpt-4o-mini
+    timeout-seconds: 5
+  seed:
+    enabled: false
