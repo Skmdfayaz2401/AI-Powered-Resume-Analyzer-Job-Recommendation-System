@@ -1,3 +1,4 @@
+
 server:
   port: ${SERVER_PORT:8080}
 
@@ -6,10 +7,10 @@ spring:
     name: careerfit-resume-analyzer
 
   datasource:
-    url: ${DB_URL:jdbc:mysql://localhost:3306/careerfit_db?createDatabaseIfNotExist=true&useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=UTC}
-    username: ${DB_USERNAME:root}
+    url: ${DB_URL:jdbc:postgresql://localhost:5432/careerfit_db}
+    username: ${DB_USERNAME:postgres}
     password: ${DB_PASSWORD:}
-    driver-class-name: com.mysql.cj.jdbc.Driver
+    driver-class-name: org.postgresql.Driver
 
   jpa:
     hibernate:
